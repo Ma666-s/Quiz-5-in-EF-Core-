@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|e:\\route\\backend\\c#\\exam in [ ef core ]\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|e:\\route\\backend\\c#\\exam in [ ef core ]\\consoleapp\\configurations\\tapedvdconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\configurations\\tapedvdconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|e:\\route\\backend\\c#\\exam in [ ef core ]\\consoleapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|e:\\route\\backend\\c#\\exam in [ ef core ]\\consoleapp\\contexts\\movierentalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\contexts\\movierentalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|e:\\route\\backend\\c#\\exam in [ ef core ]\\consoleapp\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFA23414-6BC3-44F9-AE26-4BE2A6B93F58}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TapeDVDConfiguration.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Configurations\\TapeDVDConfiguration.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Configurations\\TapeDVDConfiguration.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Configurations\\TapeDVDConfiguration.cs",
+              "RelativeToolTip": "ConsoleApp\\Configurations\\TapeDVDConfiguration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:17:58.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Models\\Movie.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Models\\Movie.cs",
+              "RelativeToolTip": "ConsoleApp\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:56:02.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250907155023_InitialCreate.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs",
+              "RelativeToolTip": "ConsoleApp\\Migrations\\20250907155023_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:50:23.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Member.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Models\\Member.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Models\\Member.cs",
+              "RelativeToolTip": "ConsoleApp\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:32:56.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieRentalContext.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Contexts\\MovieRentalContext.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Contexts\\MovieRentalContext.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Contexts\\MovieRentalContext.cs",
+              "RelativeToolTip": "ConsoleApp\\Contexts\\MovieRentalContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:28:48.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "E:\\Route\\backend\\C#\\Exam in [ EF Core ]\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAjwDEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T15:23:51.628Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
